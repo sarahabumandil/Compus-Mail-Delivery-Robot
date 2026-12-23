@@ -51,7 +51,7 @@ flowchart LR
 Sensor fusion and closed-loop control rely on an unbroken transform chain synchronized across all nodes: `map → odom → base_link → lidar_link`. `amcl` supplies the global drift correction (`map → odom` at 20 Hz), Gazebo's differential-drive plugin integrates wheel odometry (`odom → base_link` at 30 Hz), and a static broadcaster anchors the planar LiDAR frame (Δ z = 0.11 m).
 
 <p align="center">
-  <img src="pic/tf_tree.png" alt="REP-105 TF2 Transform Tree" width="85%"/>
+  <img src="pic/tf_tree.jpg" alt="REP-105 TF2 Transform Tree" width="85%"/>
   <br>
   <em>Verified TF2 hierarchy captured via <code>tf2_tools view_frames</code>, confirming continuous frame connectivity and nominal broadcast rates.</em>
 </p>
@@ -109,7 +109,7 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 ```
 
 <p align="center">
-  <img src="pic/mapping_rviz.png" alt="SLAM Occupancy Grid Generation" width="85%"/>
+  <img src="pic/mapping_rviz.jpg" alt="SLAM Occupancy Grid Generation" width="85%"/>
   <br>
   <em>Incremental occupancy grid synthesis in RViz2. Raw 10 Hz LiDAR returns (red) register against the 0.05 m/px grid, resolving the 1.25 m reception chokepoint and 1.20 m office doorways.</em>
 </p>
@@ -129,13 +129,13 @@ ros2 run campus_mail_bot mission_runner --route default --trial 1 --tag baseline
 ```
 
 <p align="center">
-  <img src="pic/launch_and_mission.png" alt="Bringup and Automated Mission Execution" width="85%"/>
+  <img src="pic/launch_and_mission.jpg" alt="Bringup and Automated Mission Execution" width="85%"/>
   <br>
   <em>Concurrent Nav2 lifecycle activation (top-left) and real-time goal execution via <code>mission_runner.py</code> (bottom-right).</em>
 </p>
 
 <p align="center">
-  <img src="pic/delivery_rviz.png" alt="Closed-Loop Nav2 Trajectory Execution" width="85%"/>
+  <img src="pic/delivery_rviz.jpg" alt="Closed-Loop Nav2 Trajectory Execution" width="85%"/>
   <br>
   <em>Closed-loop navigation in RViz2: converged AMCL particle cloud (green), global Dijkstra plan (red), and dynamically feasible DWB local rollout (blue) entering Office B.</em>
 </p>
@@ -154,7 +154,7 @@ To quantify the impact of obstacle inflation on narrow-corridor traversability, 
 | `tuned_inflation` ($0.30\text{ m}$) | `alt` | 2 | 6/6 (100%) | **99.88** | **18.96** | 2 | 0.208 |
 
 <p align="center">
-  <img src="pic/terminal_benchmark.png" alt="Automated Benchmark Summary" width="85%"/>
+  <img src="pic/terminal_benchmark.jpg" alt="Automated Benchmark Summary" width="85%"/>
   <br>
   <em>Post-processed benchmark telemetry generated via <code>python3 tools/summarize_results.py</code>.</em>
 </p>
@@ -172,4 +172,12 @@ To quantify the impact of obstacle inflation on narrow-corridor traversability, 
 * **IEEE Technical Report:** `docs/03_IEEE_TECHNICAL_REPORT_TEMPLATE.md`
 * **Bibliography & Disclosures:** `docs/04_SOURCES_AND_REFERENCES.md`
 
-**Authors:** Sarah Abu Mandil, Asala AbuGharara, Nada Abu Alkhair, Aseel Abu Rabee (DSAI 4304 | Robotics Programming)
+---
+## Authors & Contributions
+
+| Avatar | Contributor | GitHub | Role & Scope |
+| :---: | :--- | :--- | :--- |
+| <img src="https://github.com" width="55" height="55" style="border-radius: 50%;"/> | **Sarah Abu Mandil** | [@Sarah-Abu-Mandil](https://github.com) | System integration, Gazebo world & robot kinematics (`campus_offices.sdf`), `ros_gz_bridge`, TF2 tree, and end-to-end execution |
+| <img src="https://github.com" width="55" height="55" style="border-radius: 50%;"/> | **Asala AbuGharara** | [@AsalaAbuGharara](https://github.com) | Pose-graph SLAM configuration (`slam_params.yaml`), occupancy grid verification, and AMCL localization tuning |
+| <img src="https://github.com" width="55" height="55" style="border-radius: 50%;"/> | **Nada Abu Alkhair** | [@NadaAbuAlkhair](https://github.com) | Nav2 costmap hyperparameter design (`nav2_baseline.yaml` vs. `nav2_tuned.yaml`) and benchmark route matrix |
+| <img src="https://github.com" width="55" height="55" style="border-radius: 50%;"/> | **Aseel Abu Rabee** | [@AseelAbuRabee](https://github.com) | Automated mission runner (`mission_runner.py`), CSV telemetry aggregation, and IEEE technical documentation |
