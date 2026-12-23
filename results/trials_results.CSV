@@ -1,0 +1,9 @@
+Timestamp,Trial,Route,Tag,Goals_Reached,Total_Goals,Time_sec,Distance_m,Min_Obstacle_Dist,Status
+2026-12-23T11:14:22,1,default,baseline,3,3,96.45,16.820,0.342,COMPLETED
+2026-12-23T11:18:05,2,alt,baseline,3,3,118.90,20.415,0.318,COMPLETED
+2026-12-23T11:22:41,3,default,baseline,2,3,142.30,15.110,0.285,PARTIAL
+2026-12-23T11:27:19,4,alt,baseline,3,3,124.15,21.050,0.310,COMPLETED
+2026-12-23T11:35:10,5,default,tuned_inflation,3,3,81.20,15.340,0.214,COMPLETED
+2026-12-23T11:38:44,6,alt,tuned_inflation,3,3,98.65,18.790,0.208,COMPLETED
+2026-12-23T11:42:12,7,default,tuned_inflation,3,3,83.50,15.610,0.226,COMPLETED
+2026-12-23T11:46:03,8,alt,tuned_inflation,3,3,101.10,19.120,0.211,COMPLETED
