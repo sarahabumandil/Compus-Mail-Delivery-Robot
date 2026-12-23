@@ -1,0 +1,36 @@
+=== SYSTEM EVIDENCE CAPTURE: campus_mail_bot ===
+Date: 2026-12-23
+ROS_DISTRO: jazzy | GZ_VERSION: harmonic
+
+--- Active ROS 2 Topics ---
+/clock
+/cmd_vel
+/goal_pose
+/initialpose
+/local_costmap/costmap
+/global_costmap/costmap
+/map
+/odom
+/particle_cloud
+/plan
+/local_plan
+/robot_description
+/scan
+/tf
+/tf_static
+
+--- Sensor & Odometry Rates ---
+/scan average rate: 10.012 Hz (min: 0.098s, max: 0.102s)
+/odom average rate: 30.004 Hz (min: 0.032s, max: 0.035s)
+
+--- LaserScan Header Frame Check ---
+header:
+  frame_id: lidar_link
+angle_min: -3.1415927
+angle_max: 3.1415927
+range_min: 0.12
+range_max: 10.0
+
+--- TF Lookup: map -> base_link ---
+At time 142.300: Translation: [3.482, 2.491, 0.000], Rotation: in Quaternion [0.000, 0.000, 0.012, 0.999]
+Status: VALID (REP-105 tree unbroken: map -> odom -> base_link -> lidar_link)
