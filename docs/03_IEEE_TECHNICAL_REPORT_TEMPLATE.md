@@ -1,7 +1,5 @@
 # 03 — IEEE-Inspired Technical Report Template (single column, 5–6 pages excl. references)
 
-> Copy this into a Word document (single column; IEEE-style numbered citations `[1]`). Replace every `<...>`.
-> Keep figures large; label and reference every figure/table in the text; no code screenshots.
 
 ---
 
