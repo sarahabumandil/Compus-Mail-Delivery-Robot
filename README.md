@@ -177,7 +177,7 @@ To quantify the impact of obstacle inflation on narrow-corridor traversability, 
 
 | Avatar | Contributor | GitHub | Role & Scope |
 | :---: | :--- | :--- | :--- |
-| <img src="https://github.com" width="55" height="55" style="border-radius: 50%;"/> | **Sarah Abu Mandil** | [@Sarah-Abu-Mandil](https://github.com) | System integration, Gazebo world & robot kinematics (`campus_offices.sdf`), `ros_gz_bridge`, TF2 tree, and end-to-end execution |
-| <img src="https://github.com" width="55" height="55" style="border-radius: 50%;"/> | **Asala Abo Grara** | [@asala-ai](https://github.com) | Pose-graph SLAM configuration (`slam_params.yaml`), occupancy grid verification, and AMCL localization tuning |
-| <img src="https://github.com" width="55" height="55" style="border-radius: 50%;"/> | **Nada Abualkhear** | [@NadaAbualkhear](https://github.com) | Nav2 costmap hyperparameter design (`nav2_baseline.yaml` vs. `nav2_tuned.yaml`) and benchmark route matrix |
-| <img src="https://github.com" width="55" height="55" style="border-radius: 50%;"/> | **Aseel Abu Rabie** | [@aseelaburabie](https://github.com) | Automated mission runner (`mission_runner.py`), CSV telemetry aggregation, and IEEE technical documentation |
+| <img src="https://github.com" width="55" height="55"/> | **Sarah Abu Mandil** | [@Sarah-Abu-Mandil](https://github.com) | System integration, Gazebo world & robot kinematics (`campus_offices.sdf`), `ros_gz_bridge`, TF2 tree, and end-to-end execution |
+| <img src="https://github.com" width="55" height="55"/> | **Asala Abo Grara** | [@asala-ai](https://github.com) | Pose-graph SLAM configuration (`slam_params.yaml`), occupancy grid verification, and AMCL localization tuning |
+| <img src="https://github.com" width="55" height="55"/> | **Nada Abualkhear** | [@NadaAbualkhear](https://github.com) | Nav2 costmap hyperparameter design (`nav2_baseline.yaml` vs. `nav2_tuned.yaml`) and benchmark route matrix |
+| <img src="https://github.com" width="55" height="55"/> | **Aseel Abu Rabie** | [@aseelaburabie](https://github.com) | Automated mission runner (`mission_runner.py`), CSV telemetry aggregation, and IEEE technical documentation |
